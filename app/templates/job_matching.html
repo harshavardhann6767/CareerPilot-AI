@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Job Matching | CareerPilot AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+
+        <h2>✨ CareerPilot AI</h2>
+
+        <nav>
+            <a href="/">Dashboard</a>
+            <a href="/resume">Resume Analyzer</a>
+            <a href="/jobs" class="active">Job Matching</a>
+        </nav>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <h1>AI Job Matching</h1>
+            <p>Discover job opportunities that match your skills and experience.</p>
+        </header>
+
+        <section class="tool-card">
+
+            <h2>Find Your Best Job Matches</h2>
+
+            <p>Upload your resume and compare it against multiple job descriptions.</p>
+
+            <form id="jobMatchingForm">
+
+                <label for="jobResume">Upload Your Resume (PDF)</label>
+
+                <input
+                    type="file"
+                    id="jobResume"
+                    name="resume"
+                    accept=".pdf,application/pdf"
+                    required
+                >
+
+                <div id="jobDescriptionContainer">
+
+                    <div class="job-input-card">
+
+                        <label>Job Description 1</label>
+
+                        <textarea
+                            name="job_descriptions"
+                            class="job-description"
+                            placeholder="Paste the first job description..."
+                            rows="7"
+                            required
+                        ></textarea>
+
+                    </div>
+
+                </div>
+
+                <button type="button" id="addJobButton">
+                    + Add Another Job
+                </button>
+
+                <button type="submit" id="matchJobsButton">
+                    Find Matching Jobs
+                </button>
+
+            </form>
+
+            <div id="jobMatchingStatus"></div>
+
+            <section id="jobMatchingResults" hidden>
+
+                <h2>Your Job Matches</h2>
+
+                <div id="jobResultsContent"></div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/job_matching.js') }}"></script>
+
+</body>
+</html>

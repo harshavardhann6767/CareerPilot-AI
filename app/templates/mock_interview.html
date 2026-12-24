@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Mock Interview | CareerPilot AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="page-header">
+            <a href="/" class="back-link">← Back to Dashboard</a>
+
+            <h1>AI Mock Interview</h1>
+
+            <p>
+                Practice real interview questions, submit your answers
+                and receive personalized AI feedback.
+            </p>
+        </header>
+
+
+        <!-- Interview Setup -->
+
+        <section class="resume-section" id="interviewSetup">
+
+            <h2>Start Your Mock Interview</h2>
+
+            <form id="mockInterviewForm">
+
+                <div class="form-group">
+                    <label for="mockResume">Upload Your Resume (PDF)</label>
+
+                    <input
+                        type="file"
+                        id="mockResume"
+                        name="resume"
+                        accept=".pdf"
+                        required
+                    >
+                </div>
+
+
+                <div class="form-group">
+                    <label for="mockJobRole">Target Job Role</label>
+
+                    <input
+                        type="text"
+                        id="mockJobRole"
+                        name="job_role"
+                        placeholder="Example: Python Developer"
+                        required
+                    >
+                </div>
+
+
+                <button type="submit" id="startMockButton">
+                    Start Mock Interview
+                </button>
+
+            </form>
+
+            <p id="mockInterviewStatus"></p>
+
+        </section>
+
+
+        <!-- Interview Area -->
+
+        <section id="mockInterviewArea" hidden>
+
+            <div class="interview-progress">
+                <p id="questionProgress">Question 1 of 5</p>
+
+                <div class="progress-track">
+                    <div id="progressBar"></div>
+                </div>
+            </div>
+
+
+            <div class="resume-section">
+
+                <p id="questionTopic"></p>
+
+                <h2 id="currentQuestion">
+                    Your interview question will appear here.
+                </h2>
+
+                <p id="questionDifficulty"></p>
+
+
+                <div class="form-group">
+
+                    <label for="candidateAnswer">
+                        Your Answer
+                    </label>
+
+                    <textarea
+                        id="candidateAnswer"
+                        rows="7"
+                        placeholder="Type your answer here..."
+                    ></textarea>
+
+                </div>
+
+
+                <button id="submitAnswerButton">
+                    Submit Answer
+                </button>
+
+                <p id="answerStatus"></p>
+
+            </div>
+
+
+            <!-- AI Evaluation -->
+
+            <div id="evaluationResult" hidden>
+
+                <h2>AI Evaluation</h2>
+
+                <div class="resume-section">
+
+                    <h3 id="answerScore"></h3>
+
+                    <p id="answerRating"></p>
+
+                    <h3>Strengths</h3>
+                    <ul id="answerStrengths"></ul>
+
+                    <h3>Areas to Improve</h3>
+                    <ul id="answerImprovements"></ul>
+
+                    <h3>Feedback</h3>
+                    <p id="answerFeedback"></p>
+
+                    <h3>Improved Answer</h3>
+                    <p id="improvedAnswer"></p>
+
+                    <button id="nextQuestionButton">
+                        Next Question
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Final Report -->
+
+        <section id="mockInterviewReport" hidden>
+
+            <div class="resume-section">
+
+                <h2>Mock Interview Completed!</h2>
+
+                <h3 id="finalScore"></h3>
+
+                <p id="finalSummary"></p>
+
+                <button id="restartInterviewButton">
+                    Start Another Interview
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script src="{{ url_for('static', filename='js/mock_interview.js') }}"></script>
+
+</body>
+</html>

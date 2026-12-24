@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Analyzer | CareerPilot AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <aside class="sidebar">
+            <h2>✨ CareerPilot AI</h2>
+
+            <nav>
+                <a href="/">Dashboard</a>
+                <a href="/resume" class="active">Resume Analyzer</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+
+            <header>
+                <h1>AI Resume Analyzer</h1>
+                <p>Analyze your resume against your target job description.</p>
+            </header>
+
+            <section class="tool-card">
+
+                <h2>Upload Your Resume</h2>
+                <p>Upload your resume in PDF format.</p>
+
+                <form id="resumeForm">
+
+                    <label for="resumeFile">Choose Resume (PDF)</label>
+                    <input
+                        type="file"
+                        id="resumeFile"
+                        name="resume"
+                        accept=".pdf,application/pdf"
+                        required
+                    >
+
+                    <label for="jobDescription">Job Description</label>
+                    <textarea
+                        id="jobDescription"
+                        name="job_description"
+                        rows="8"
+                        placeholder="Paste the job description here..."
+                        required
+                    ></textarea>
+
+                    <button type="submit" id="analyzeButton">
+                        Analyze Resume
+                    </button>
+
+                </form>
+
+                <div id="analysisStatus"></div>
+
+                <section id="analysisResults" hidden>
+                    <h2>Analysis Results</h2>
+                    <div id="resultsContent"></div>
+                </section>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/resume.js') }}"></script>
+
+</body>
+</html>

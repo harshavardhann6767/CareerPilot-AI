@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CareerPilot AI | Career Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="bi bi-stars"></i>
+            </div>
+            <span>CareerPilot<span class="brand-ai"> AI</span></span>
+        </div>
+
+        <div class="sidebar-section">
+
+            <p class="sidebar-label">WORKSPACE</p>
+
+            <a href="/" class="nav-link active">
+                <i class="bi bi-grid"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="#assistant" class="nav-link">
+                <i class="bi bi-robot"></i>
+                <span>AI Assistant</span>
+            </a>
+
+            <a href="/resume" class="nav-link">
+                <i class="bi bi-file-earmark-person"></i>
+                <span>Resume Analyzer</span>
+            </a>
+
+            <a href="/jobs" class="nav-link">
+                <i class="bi bi-briefcase"></i>
+                <span>Job Matching</span>
+            </a>
+
+            <a href="/interview" class="nav-link">
+                <i class="bi bi-mic"></i>
+                <span>Interview Prep</span>
+            </a>
+
+            <a href="/mock-interview" class="nav-link">
+                <i class="bi bi-chat-square-text"></i>
+                <span>AI Mock Interview</span>
+            </a>
+
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">CP</div>
+
+                <div>
+                    <h4>Career Explorer</h4>
+                    <p>Free Workspace</p>
+                </div>
+
+                <i class="bi bi-three-dots"></i>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div>
+                <p class="breadcrumb">Workspace / Dashboard</p>
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    AI System Online
+                </div>
+
+                <button class="icon-button">
+                    <i class="bi bi-bell"></i>
+                </button>
+
+                <div class="top-avatar">CP</div>
+
+            </div>
+
+        </header>
+
+
+        <!-- DASHBOARD -->
+
+        <section class="dashboard">
+
+            <!-- WELCOME BANNER -->
+
+            <div class="welcome-section">
+
+                <div>
+                    <p class="eyebrow">
+                        YOUR PERSONAL AI CAREER COMPANION
+                    </p>
+
+                    <h1>
+                        Build your future with
+                        <span>AI intelligence.</span>
+                    </h1>
+
+                    <p class="welcome-description">
+                        Analyze your skills, improve your resume
+                        and prepare for your dream career.
+                    </p>
+                </div>
+
+                <div class="welcome-icon">
+                    <i class="bi bi-stars"></i>
+                </div>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">
+                        <i class="bi bi-file-earmark-text"></i>
+                    </div>
+
+                    <p>Resumes Analyzed</p>
+                    <h2>0</h2>
+                    <span>Start your first analysis</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">
+                        <i class="bi bi-briefcase"></i>
+                    </div>
+
+                    <p>Jobs Matched</p>
+                    <h2>0</h2>
+                    <span>Discover opportunities</span>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon green">
+                        <i class="bi bi-lightning"></i>
+                    </div>
+
+                    <p>AI Career Tools</p>
+                    <h2>5</h2>
+                    <span>Available and ready to use</span>
+                </div>
+
+            </div>
+
+
+            <!-- CAREER TOOLS -->
+
+            <section class="section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Explore Career Tools</h2>
+                        <p>Choose an AI-powered tool to improve your career readiness.</p>
+                    </div>
+                </div>
+
+
+                <div class="tools-grid">
+
+                    <!-- TOOL 1 -->
+
+                    <div class="tool-card">
+
+                        <div class="tool-icon purple">
+                            <i class="bi bi-robot"></i>
+                        </div>
+
+                        <h3>AI Career Assistant</h3>
+
+                        <p>
+                            Ask questions about programming,
+                            placements and career development.
+                        </p>
+
+                        <a href="#assistant">
+                            Start conversation
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <!-- TOOL 2 -->
+
+                    <div class="tool-card">
+
+                        <div class="tool-icon blue">
+                            <i class="bi bi-file-earmark-person"></i>
+                        </div>
+
+                        <h3>Resume Analyzer</h3>
+
+                        <p>
+                            Analyze your resume, identify skill gaps
+                            and receive personalized improvement suggestions.
+                        </p>
+
+                        <a href="/resume">
+                            Analyze resume
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <!-- TOOL 3 -->
+
+                    <div class="tool-card">
+
+                        <div class="tool-icon green">
+                            <i class="bi bi-bullseye"></i>
+                        </div>
+
+                        <h3>Job Matching</h3>
+
+                        <p>
+                            Compare your resume against multiple job
+                            descriptions and discover suitable opportunities.
+                        </p>
+
+                        <a href="/jobs">
+                            Match jobs
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <!-- TOOL 4 -->
+
+                    <div class="tool-card">
+
+                        <div class="tool-icon purple">
+                            <i class="bi bi-mic"></i>
+                        </div>
+
+                        <h3>Interview Preparation</h3>
+
+                        <p>
+                            Generate personalized technical, project
+                            and HR interview questions with sample answers.
+                        </p>
+
+                        <a href="/interview">
+                            Prepare for interviews
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <!-- TOOL 5 -->
+
+                    <div class="tool-card">
+
+                        <div class="tool-icon blue">
+                            <i class="bi bi-chat-square-text"></i>
+                        </div>
+
+                        <h3>AI Mock Interview</h3>
+
+                        <p>
+                            Practice realistic interviews, submit answers
+                            and receive AI feedback with performance scores.
+                        </p>
+
+                        <a href="/mock-interview">
+                            Start mock interview
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- AI ASSISTANT -->
+
+            <section class="assistant-section" id="assistant">
+
+                <div class="assistant-heading">
+
+                    <div class="assistant-heading-icon">
+                        <i class="bi bi-stars"></i>
+                    </div>
+
+                    <div>
+                        <h2>CareerPilot AI Assistant</h2>
+                        <p>Your intelligent career companion.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="chat-messages" id="chatMessages">
+
+                    <div class="bot-message">
+
+                        <div class="bot-avatar">
+                            <i class="bi bi-stars"></i>
+                        </div>
+
+                        <div class="message-content">
+
+                            <span>CareerPilot AI</span>
+
+                            <p>
+                                Hello! I'm your AI career assistant.
+                                Ask me anything about programming,
+                                interviews, resumes or career growth.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <form id="chatForm" class="chat-form">
+
+                    <input
+                        type="text"
+                        id="userInput"
+                        placeholder="Ask CareerPilot anything..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="sendButton">
+                        <i class="bi bi-send-fill"></i>
+                    </button>
+
+                </form>
+
+                <p class="chat-disclaimer">
+                    AI-generated responses may contain inaccuracies.
+                    Verify important information.
+                </p>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer class="footer">
+                CareerPilot AI © 2026 · Intelligent Career Growth
+            </footer>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>

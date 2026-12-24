@@ -1,0 +1,11 @@
+
+Flask
+google-genai
+PyMuPDF
+python-dotenv
+chromadb
+sentence-transformers
+scikit-learn
+pandas
+numpy
+

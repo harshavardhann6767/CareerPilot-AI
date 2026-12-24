@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Preparation | CareerPilot AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <header class="page-header">
+            <a href="/" class="back-link">← Back to Dashboard</a>
+            <h1>AI Interview Preparation</h1>
+            <p>Generate personalized interview questions and sample answers using your resume.</p>
+        </header>
+
+        <section class="resume-section">
+            <form id="interviewForm">
+
+                <div class="form-group">
+                    <label for="interviewResume">Upload Your Resume (PDF)</label>
+                    <input type="file"
+                           id="interviewResume"
+                           name="resume"
+                           accept=".pdf"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="jobRole">Target Job Role</label>
+                    <input type="text"
+                           id="jobRole"
+                           name="job_role"
+                           placeholder="Example: Python Developer"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="interviewJobDescription">
+                        Job Description (Optional)
+                    </label>
+                    <textarea
+                        id="interviewJobDescription"
+                        name="job_description"
+                        rows="6"
+                        placeholder="Paste the job description here..."></textarea>
+                </div>
+
+                <button type="submit" id="generateInterviewButton">
+                    Generate Interview Preparation
+                </button>
+
+            </form>
+
+            <p id="interviewStatus"></p>
+        </section>
+
+        <section id="interviewResults" hidden>
+            <h2>Your Personalized Interview Preparation</h2>
+
+            <div id="technicalQuestions"></div>
+            <div id="projectQuestions"></div>
+            <div id="hrQuestions"></div>
+            <div id="interviewTips"></div>
+        </section>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/interview_prep.js') }}"></script>
+</body>
+</html>
